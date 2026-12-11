@@ -456,7 +456,7 @@ and gives back the entire benefit of moving it.
 
 ## Requirements
 
-- **Go 1.27.4+** (`go.mod` declares `go 1.27.4`)
+- **Go 1.27.5+** (`go.mod` declares `go 1.27.5`)
 - OpenTelemetry Go SDK v1.47.0+ (`go.mod` requires `go.opentelemetry.io/otel` v1.47.0)
 
 ## License
